@@ -2,6 +2,19 @@ const printButton = document.querySelector("#print-page");
 const languageButton = document.querySelector("#language-toggle");
 
 const frenchToChinese = {
+  "Commande 6": "订单 6",
+  "Détails de la commande | Audi TT RS 2.5 1/18": "订单详情 | 奥迪 TT RS 2.5 1/18",
+  "EN ATTENTE D’ENLÈVEMENT": "等待快递取件",
+  "En attente d’enlèvement": "待快递取件",
+  "Enlèvement prévu le 27 novembre 2026 à 09:50 (heure de Paris).": "预计 2026 年 11 月 27 日 09:50（巴黎时间）快递取件。",
+  "24 novembre 2026 à 16:44": "2026 年 11 月 24 日 16:44",
+  "26 novembre 2026 · 23:41:23": "2026 年 11 月 26 日 · 23:41:23",
+  "27 novembre 2026 · 09:50 (heure de Paris)": "2026 年 11 月 27 日 · 09:50（巴黎时间）",
+  "Couleur : Bleue": "颜色：蓝色",
+  "Matière : Métal": "材质：合金",
+  "Audi TT RS 2.5, photo 1": "奥迪 TT RS 2.5，照片 1",
+  "Audi TT RS 2.5, photo 2": "奥迪 TT RS 2.5，照片 2",
+  "Audi TT RS 2.5, photo 3": "奥迪 TT RS 2.5，照片 3",
   "Commande 5": "订单 5",
   "Alpine Alpenglow 1/18": "Alpine Alpenglow 1/18",
   "17 novembre 2026 à 16:43:50": "2026 年 11 月 17 日 16:43:50",
