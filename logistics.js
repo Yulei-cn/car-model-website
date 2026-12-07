@@ -2,6 +2,8 @@ const printButton = document.querySelector("#print-page");
 const languageButton = document.querySelector("#language-toggle");
 
 const frenchToChinese = {
+  "1er décembre 2026 à 15:21": "2026 年 12 月 1 日 15:21",
+  "7 décembre 2026 à 10:14": "2026 年 12 月 7 日 10:14",
   "Commande 7": "订单 7",
   "Acheteur": "买家",
   "29 novembre 2026 à 20:29:49": "2026 年 11 月 29 日 20:29:49",
