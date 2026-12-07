@@ -2,6 +2,14 @@ const printButton = document.querySelector("#print-page");
 const languageButton = document.querySelector("#language-toggle");
 
 const frenchToChinese = {
+  "Commande 7": "订单 7",
+  "Acheteur": "买家",
+  "29 novembre 2026 à 20:29:49": "2026 年 11 月 29 日 20:29:49",
+  "Volkswagen ID.R (2019)": "大众 ID.R（2019）",
+  "Détails de la commande | Volkswagen ID.R (2019)": "订单详情 | 大众 ID.R（2019）",
+  "Volkswagen ID.R (2019), photo 1": "大众 ID.R（2019），照片 1",
+  "Volkswagen ID.R (2019), photo 2": "大众 ID.R（2019），照片 2",
+  "Volkswagen ID.R (2019), photo 3": "大众 ID.R（2019），照片 3",
   "Commande 6": "订单 6",
   "Détails de la commande | Audi TT RS 2.5 1/18": "订单详情 | 奥迪 TT RS 2.5 1/18",
   "EN ATTENTE D’ENLÈVEMENT": "等待快递取件",
